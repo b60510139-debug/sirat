@@ -1,0 +1,495 @@
+{
+  "name": "Quran app background library",
+  "generated_at": "2026-12-16T15:36:32+02:00",
+  "license_summary": "All images and videos: Pexels License (free for commercial use, no attribution required). Fonts: SIL Open Font License 1.1 (Google Fonts).",
+  "images": [
+    {
+      "file": "n01.webp",
+      "scene": "mosque",
+      "scene_ar": "مسجد / فناء جامع",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 149886,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/laleli-mosque-courtyard-at-twilight-istanbul-30121920/",
+        "photo_id": 30121920,
+        "photographer": "Cihan Çimen",
+        "photographer_url": "https://www.pexels.com/@cihancimen",
+        "original_dimensions": "1848x3280",
+        "download_url": "https://images.pexels.com/photos/30121920/pexels-photo-30121920.jpeg?cs=srgb&dl=pexels-cihancimen-30121920.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n02.webp",
+      "scene": "sea",
+      "scene_ar": "بحر وأمواج",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 114756,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/photograph-of-a-body-of-water-with-waves-4781782/",
+        "photo_id": 4781782,
+        "photographer": "Alice Castro",
+        "photographer_url": "https://www.pexels.com/@alicedecasttro",
+        "original_dimensions": "3072x4608",
+        "download_url": "https://images.pexels.com/photos/4781782/pexels-photo-4781782.jpeg?cs=srgb&dl=pexels-alicedecasttro-4781782.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n03.webp",
+      "scene": "sunset",
+      "scene_ar": "سحاب وغروب",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 31850,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/colorful-cloudy-sky-at-sunset-38602784/",
+        "photo_id": 38602784,
+        "photographer": "Nothing Ahead",
+        "photographer_url": "https://www.pexels.com/@ian-panelo",
+        "original_dimensions": "4000x6000",
+        "download_url": "https://images.pexels.com/photos/38602784/pexels-photo-38602784.jpeg?cs=srgb&dl=pexels-ian-panelo-38602784.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n04.webp",
+      "scene": "desert",
+      "scene_ar": "صحراء",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 108748,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/sand-desert-with-dunes-and-hills-20713555/",
+        "photo_id": 20713555,
+        "photographer": "Vera Emilie",
+        "photographer_url": "https://www.pexels.com/@aloevera",
+        "original_dimensions": "3972x5970",
+        "download_url": "https://images.pexels.com/photos/20713555/pexels-photo-20713555.jpeg?cs=srgb&dl=pexels-aloevera-20713555.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n05.webp",
+      "scene": "mountains",
+      "scene_ar": "جبال",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 130086,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/green-trees-on-brown-mountain-9399127/",
+        "photo_id": 9399127,
+        "photographer": "Artyom Kanshin",
+        "photographer_url": "https://www.pexels.com/@artyom-kanshin-37400998",
+        "original_dimensions": "4000x6000",
+        "download_url": "https://images.pexels.com/photos/9399127/pexels-photo-9399127.jpeg?cs=srgb&dl=pexels-artyom-kanshin-37400998-9399127.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n06.webp",
+      "scene": "stars",
+      "scene_ar": "سماء ليل بنجوم",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 134954,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/photo-of-milky-way-574115/",
+        "photo_id": 574115,
+        "photographer": "Shay Wood",
+        "photographer_url": "https://www.pexels.com/@sheenawood",
+        "original_dimensions": "1330x2000",
+        "download_url": "https://images.pexels.com/photos/574115/pexels-photo-574115.jpeg?cs=srgb&dl=pexels-sheenawood-574115.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n07.webp",
+      "scene": "rainroad",
+      "scene_ar": "طريق ممطر بالليل",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 161132,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/street-and-cars-at-night-15213874/",
+        "photo_id": 15213874,
+        "photographer": "Wallace Chuck",
+        "photographer_url": "https://www.pexels.com/@chuck",
+        "original_dimensions": "4160x6240",
+        "download_url": "https://images.pexels.com/photos/15213874/pexels-photo-15213874.jpeg?cs=srgb&dl=pexels-chuck-15213874.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n08.webp",
+      "scene": "forest",
+      "scene_ar": "غابة / شجر",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 104678,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/a-forest-covered-in-fog-with-trees-in-the-background-28106442/",
+        "photo_id": 28106442,
+        "photographer": "Ünal Karabiber",
+        "photographer_url": "https://www.pexels.com/@unalkrabbr",
+        "original_dimensions": "2252x4000",
+        "download_url": "https://images.pexels.com/photos/28106442/pexels-photo-28106442.jpeg?cs=srgb&dl=pexels-unalkrabbr-28106442.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    }
+  ],
+  "videos": [
+    {
+      "file": "v01.mp4",
+      "scene": "sea",
+      "scene_ar": "بحر وأمواج",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 623875,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/serene-ocean-waves-at-dusk-39562004/",
+        "video_id": 39562004,
+        "photographer": "Nelia Lupa",
+        "photographer_url": "https://www.pexels.com/@nelia-lupa-2162787021/",
+        "source_file": "https://videos.pexels.com/video-files/39562004/16859062_1080_1920_60fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 9,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 25 (maxrate 1400k)"
+    },
+    {
+      "file": "v02.mp4",
+      "scene": "sunset",
+      "scene_ar": "سحاب وغروب",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 119470,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/vibrant-sunset-sky-timelapse-40774070/",
+        "video_id": 40774070,
+        "photographer": "정규송 Nui MALAMA",
+        "photographer_url": "https://www.pexels.com/@nui-malama-169330637/",
+        "source_file": "https://videos.pexels.com/video-files/40774070/17415183_1440_2560_30fps.mp4",
+        "source_dimensions": "1440x2560",
+        "source_duration_s": 10,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 25 (maxrate 1400k)"
+    },
+    {
+      "file": "v03.mp4",
+      "scene": "stars",
+      "scene_ar": "سماء ليل بنجوم",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 612235,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/the-milky-way-galaxy-is-shown-in-this-image-27638338/",
+        "video_id": 27638338,
+        "photographer": "Orhan Pergel",
+        "photographer_url": "https://www.pexels.com/@skylake/",
+        "source_file": "https://videos.pexels.com/video-files/27638338/12191404_2160_3840_25fps.mp4",
+        "source_dimensions": "2160x3840",
+        "source_duration_s": 5,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 25 (maxrate 1400k)"
+    },
+    {
+      "file": "v04.mp4",
+      "scene": "rainroad",
+      "scene_ar": "طريق ممطر بالليل",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 365393,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/moody-nighttime-city-street-with-rain-35153704/",
+        "video_id": 35153704,
+        "photographer": "Talip  Culu",
+        "photographer_url": "https://www.pexels.com/@talip-culu-16871114/",
+        "source_file": "https://videos.pexels.com/video-files/35153704/14892291_1080_1920_30fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 9,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 25 (maxrate 1400k)"
+    },
+    {
+      "file": "v05.mp4",
+      "scene": "forest",
+      "scene_ar": "غابة / شجر",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 579422,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/serene-forest-landscape-in-spring-38893403/",
+        "video_id": 38893403,
+        "photographer": "sylmora1",
+        "photographer_url": "https://www.pexels.com/@sylmora1-2163279515/",
+        "source_file": "https://videos.pexels.com/video-files/38893403/16537612_2160_3840_24fps.mp4",
+        "source_dimensions": "2160x3840",
+        "source_duration_s": 8,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 25 (maxrate 1400k)"
+    },
+    {
+      "file": "v06.mp4",
+      "scene": "desert",
+      "scene_ar": "صحراء",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 298121,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/dubai-s-golden-desert-18897114/",
+        "video_id": 18897114,
+        "photographer": "Annemarie Horne",
+        "photographer_url": "https://www.pexels.com/@annemariehorne/",
+        "source_file": "https://videos.pexels.com/video-files/18897114/18897114-uhd_1440_2560_30fps.mp4",
+        "source_dimensions": "1440x2560",
+        "source_duration_s": 10,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 25 (maxrate 1400k)"
+    }
+  ],
+  "fonts": [
+    {
+      "file": "amiri-Regular.woff2",
+      "family": "Amiri",
+      "style": "Regular 400",
+      "format": "WOFF2",
+      "subset": "arabic (no Latin)",
+      "bytes": 108492,
+      "source": {
+        "site": "Google Fonts",
+        "css_url": "https://fonts.googleapis.com/css2?family=Amiri&display=swap",
+        "file_url": "https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUrtLMS7JNKIjk.woff2",
+        "license_metadata": "https://raw.githubusercontent.com/google/fonts/main/ofl/amiri/METADATA.pb"
+      },
+      "license": {
+        "name": "SIL Open Font License 1.1",
+        "id": "OFL-1.1",
+        "url": "https://openfontlicense.org",
+        "attribution_required": false,
+        "commercial_use": true
+      }
+    },
+    {
+      "file": "scheherazadenew-Regular.woff2",
+      "family": "Scheherazade New",
+      "style": "Regular 400",
+      "format": "WOFF2",
+      "subset": "arabic (no Latin)",
+      "bytes": 79168,
+      "source": {
+        "site": "Google Fonts",
+        "css_url": "https://fonts.googleapis.com/css2?family=Scheherazade+New&display=swap",
+        "file_url": "https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwFmO3wq9IqeuA.woff2",
+        "license_metadata": "https://raw.githubusercontent.com/google/fonts/main/ofl/scheherazadenew/METADATA.pb"
+      },
+      "license": {
+        "name": "SIL Open Font License 1.1",
+        "id": "OFL-1.1",
+        "url": "https://openfontlicense.org",
+        "attribution_required": false,
+        "commercial_use": true
+      }
+    },
+    {
+      "file": "tajawal-Regular.woff2",
+      "family": "Tajawal",
+      "style": "Regular 400",
+      "format": "WOFF2",
+      "subset": "arabic (no Latin)",
+      "bytes": 8916,
+      "source": {
+        "site": "Google Fonts",
+        "css_url": "https://fonts.googleapis.com/css2?family=Tajawal&display=swap",
+        "file_url": "https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzSBC5xLhLFw4Q.woff2",
+        "license_metadata": "https://raw.githubusercontent.com/google/fonts/main/ofl/tajawal/METADATA.pb"
+      },
+      "license": {
+        "name": "SIL Open Font License 1.1",
+        "id": "OFL-1.1",
+        "url": "https://openfontlicense.org",
+        "attribution_required": false,
+        "commercial_use": true
+      }
+    },
+    {
+      "file": "cairo-Regular.woff2",
+      "family": "Cairo",
+      "style": "Regular 400",
+      "format": "WOFF2",
+      "subset": "arabic (no Latin)",
+      "bytes": 13376,
+      "source": {
+        "site": "Google Fonts",
+        "css_url": "https://fonts.googleapis.com/css2?family=Cairo&display=swap",
+        "file_url": "https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-a1biLC2CikE0n8H9.woff2",
+        "license_metadata": "https://raw.githubusercontent.com/google/fonts/main/ofl/cairo/METADATA.pb"
+      },
+      "license": {
+        "name": "SIL Open Font License 1.1",
+        "id": "OFL-1.1",
+        "url": "https://openfontlicense.org",
+        "attribution_required": false,
+        "commercial_use": true
+      }
+    }
+  ],
+  "totals": {
+    "images_bytes": 936090,
+    "videos_bytes": 2598516,
+    "library_bytes": 3534606,
+    "fonts_bytes": 209952,
+    "library_mb": 3.37,
+    "fonts_kb": 205.0
+  },
+  "notes": [
+    "Images are 9:16 (1080x1920) WebP, all under 200 KB.",
+    "Videos are 720x1280 H.264 MP4, 3.0 s, no audio track, each with a 0.35 s crossfade at the loop seam so <video loop> plays without a visible jump.",
+    "No people in frame; no watermarks or brand logos.",
+    "Licenses: Pexels License allows commercial use with modification and no attribution. OFL fonts may be embedded and served with the app."
+  ]
+}

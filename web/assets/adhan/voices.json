@@ -1,0 +1,48 @@
+{
+ "voices": [
+  {
+   "id": "minshawi",
+   "label": "محمد صديق المنشاوي",
+   "sub": "أذان كامل",
+   "raw": "adhan_minshawi",
+   "rawFajr": null,
+   "secs": 252,
+   "secsFajr": 0
+  },
+  {
+   "id": "nasser",
+   "label": "ناصر القطامي",
+   "sub": "أذان كامل",
+   "raw": "adhan_nasser",
+   "rawFajr": null,
+   "secs": 132,
+   "secsFajr": 0
+  },
+  {
+   "id": "muaiqly",
+   "label": "ماهر المعيقلي",
+   "sub": "أذان كامل",
+   "raw": "adhan_muaiqly",
+   "rawFajr": null,
+   "secs": 237,
+   "secsFajr": 0
+  },
+  {
+   "id": "takbir",
+   "label": "تكبير قصير",
+   "sub": "تنبيه قصير بدل الأذان",
+   "raw": "takbir",
+   "rawFajr": null,
+   "secs": 0,
+   "secsFajr": 0
+  }
+ ],
+ "fajrMode": "own",
+ "fajrOptions": [
+  {
+   "id": "abdulbasit",
+   "label": "عبد الباسط عبد الصمد",
+   "secs": 291
+  }
+ ]
+}

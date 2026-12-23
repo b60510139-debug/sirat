@@ -1,0 +1,29 @@
+# مفاتيح التوقيع وكلمات السر — لا تُرفع أبدًا
+*.jks
+*.keystore
+*.p12
+*.pass
+keystore.properties
+signing/
+.env
+.env.*
+local.properties
+
+# مخرجات البناء
+dist/
+build/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.flata
+gen/
+classes/
+dexout/
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,409 @@
+{
+  "name": "Story section background library (batch 2)",
+  "batch": 2,
+  "generated_at": "2026-12-16T16:07:25+02:00",
+  "license_summary": "All images and videos: Pexels License (free for commercial use, no attribution required).",
+  "source_note": "Scenes chosen to suit story narration: calm nature, sky, water, mountains, desert, night. No scene repeats batch 1.",
+  "images": [
+    {
+      "file": "n09.webp",
+      "scene": "waterfall",
+      "scene_ar": "شلال",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 158276,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/strong-current-of-the-dray-nur-waterfall-in-vietnam-14522906/",
+        "photo_id": 14522906,
+        "photographer": "Vincent Nguyen",
+        "photographer_url": "https://www.pexels.com/@vincentfotos/",
+        "original_dimensions": "2416x3627",
+        "download_url": "https://images.pexels.com/photos/14522906/pexels-photo-14522906.jpeg?cs=srgb&dl=pexels-vincentfotos-14522906.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q80"
+    },
+    {
+      "file": "n10.webp",
+      "scene": "lake",
+      "scene_ar": "بحيرة ومرايا ماء",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 56318,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/tree-trunk-on-lake-under-cloud-23511043/",
+        "photo_id": 23511043,
+        "photographer": "Tomáš Malík",
+        "photographer_url": "https://www.pexels.com/@tomas-malik-793526/",
+        "original_dimensions": "1825x2738",
+        "download_url": "https://images.pexels.com/photos/23511043/pexels-photo-23511043.jpeg?cs=srgb&dl=pexels-tomas-malik-793526-23511043.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n11.webp",
+      "scene": "snow",
+      "scene_ar": "جبال ثلجية",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 56758,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/fresh-snowed-mountain-slope-15475975/",
+        "photo_id": 15475975,
+        "photographer": "Darya Grey_Owl",
+        "photographer_url": "https://www.pexels.com/@darya-grey_owl-132130036/",
+        "original_dimensions": "3072x4608",
+        "download_url": "https://images.pexels.com/photos/15475975/pexels-photo-15475975.jpeg?cs=srgb&dl=pexels-darya-grey_owl-132130036-15475975.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n12.webp",
+      "scene": "meadow",
+      "scene_ar": "مرج/حقول خضراء",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 87930,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/sunny-green-hills-with-blue-sky-landscape-38009984/",
+        "photo_id": 38009984,
+        "photographer": "Burak Bahadır  Büyükkılınç",
+        "photographer_url": "https://www.pexels.com/@bahadirbuyukkilinc/",
+        "original_dimensions": "4160x6240",
+        "download_url": "https://images.pexels.com/photos/38009984/pexels-photo-38009984.jpeg?cs=srgb&dl=pexels-bahadirbuyukkilinc-38009984.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n13.webp",
+      "scene": "aurora",
+      "scene_ar": "شفق قطبي",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 33120,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/captivating-northern-lights-in-vibrant-colors-35069882/",
+        "photo_id": 35069882,
+        "photographer": "Daniil Ustinov",
+        "photographer_url": "https://www.pexels.com/@idzzzed/",
+        "original_dimensions": "3264x4928",
+        "download_url": "https://images.pexels.com/photos/35069882/pexels-photo-35069882.jpeg?cs=srgb&dl=pexels-idzzzed-35069882.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n14.webp",
+      "scene": "valley",
+      "scene_ar": "وادي وضباب",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 104484,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/mountain-valley-covered-with-fog-24604551/",
+        "photo_id": 24604551,
+        "photographer": "Q. Hưng Phạm",
+        "photographer_url": "https://www.pexels.com/@qhung999/",
+        "original_dimensions": "2842x4096",
+        "download_url": "https://images.pexels.com/photos/24604551/pexels-photo-24604551.jpeg?cs=srgb&dl=pexels-qhung999-24604551.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n15.webp",
+      "scene": "ocean",
+      "scene_ar": "بحر فيروزي من فوق",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 100676,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/green-deep-sea-15739642/",
+        "photo_id": 15739642,
+        "photographer": "Josh Withers",
+        "photographer_url": "https://www.pexels.com/@hellojoshwithers/",
+        "original_dimensions": "2758x3683",
+        "download_url": "https://images.pexels.com/photos/15739642/pexels-photo-15739642.jpeg?cs=srgb&dl=pexels-hellojoshwithers-15739642.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q82"
+    },
+    {
+      "file": "n16.webp",
+      "scene": "canyon",
+      "scene_ar": "أخدود صخري",
+      "format": "WebP",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 156084,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/barren-canyon-rocks-17919279/",
+        "photo_id": 17919279,
+        "photographer": "Ahmed ؜",
+        "photographer_url": "https://www.pexels.com/@mutecevvil/",
+        "original_dimensions": "4672x7008",
+        "download_url": "https://images.pexels.com/photos/17919279/pexels-photo-17919279.jpeg?cs=srgb&dl=pexels-mutecevvil-17919279.jpg&fm=jpg"
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "center-cropped to 9:16, resized to 1080x1920, WebP q78"
+    }
+  ],
+  "videos": [
+    {
+      "file": "v07.mp4",
+      "scene": "waterfall",
+      "scene_ar": "شلال",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 447667,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/serene-forest-waterfall-with-lush-greenery-40011100/",
+        "video_id": 40011100,
+        "photographer": "Efrem  Efre",
+        "photographer_url": "https://www.pexels.com/@efrem-efre-2786187/",
+        "source_file": "https://videos.pexels.com/video-files/40011100/17075612_1080_1920_25fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 11,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 27 (maxrate 1000k)"
+    },
+    {
+      "file": "v08.mp4",
+      "scene": "lake",
+      "scene_ar": "بحيرة ومرايا ماء",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 446058,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/serene-mountain-stream-flowing-over-rocks-31643898/",
+        "video_id": 31643898,
+        "photographer": "Juan Camilo Trujillo  Botero 🇨🇴📸",
+        "photographer_url": "https://www.pexels.com/@juansegmentado/",
+        "source_file": "https://videos.pexels.com/video-files/31643898/13481796_1080_1920_60fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 10,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 27 (maxrate 1000k)"
+    },
+    {
+      "file": "v09.mp4",
+      "scene": "mountains",
+      "scene_ar": "جبال وسحاب",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 186872,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/misty-mountain-peaks-shrouded-in-clouds-39107095/",
+        "video_id": 39107095,
+        "photographer": "Ahmet Mert",
+        "photographer_url": "https://www.pexels.com/@ahmetmert/",
+        "source_file": "https://videos.pexels.com/video-files/39107095/16638602_1080_1920_60fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 10,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 27 (maxrate 1000k)"
+    },
+    {
+      "file": "v10.mp4",
+      "scene": "meadow",
+      "scene_ar": "مرج/حقول خضراء",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 441155,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/golden-grasses-sway-in-gentle-breeze-outdoors-35981994/",
+        "video_id": 35981994,
+        "photographer": "정규송 Nui MALAMA",
+        "photographer_url": "https://www.pexels.com/@nui-malama-169330637/",
+        "source_file": "https://videos.pexels.com/video-files/35981994/15257360_1080_1920_30fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 13,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 27 (maxrate 1000k)"
+    },
+    {
+      "file": "v11.mp4",
+      "scene": "aurora",
+      "scene_ar": "شفق قطبي",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 291400,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/stunning-aurora-borealis-over-rocky-seashore-35206733/",
+        "video_id": 35206733,
+        "photographer": "Alari Tammsalu",
+        "photographer_url": "https://www.pexels.com/@alaritammsalu/",
+        "source_file": "https://videos.pexels.com/video-files/35206733/14915389_1080_1920_24fps.mp4",
+        "source_dimensions": "1080x1920",
+        "source_duration_s": 6,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 27 (maxrate 1000k)"
+    },
+    {
+      "file": "v12.mp4",
+      "scene": "ocean",
+      "scene_ar": "بحر فيروزي من فوق",
+      "format": "MP4 / H.264 High, yuv420p",
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.0,
+      "fps": 25,
+      "audio": false,
+      "bytes": 441779,
+      "seamless_loop": "yes - 0.35 s crossfade across the loop seam",
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/aerial-view-of-turquoise-ocean-waves-37090205/",
+        "video_id": 37090205,
+        "photographer": "David Pickup |  Advertising & Marketing  🇬🇧",
+        "photographer_url": "https://www.pexels.com/@davidpickup/",
+        "source_file": "https://videos.pexels.com/video-files/37090205/15712452_1920_1080_60fps.mp4",
+        "source_dimensions": "1920x1080",
+        "source_duration_s": 8,
+        "trim_start_s": 1.0
+      },
+      "license": {
+        "name": "Pexels License",
+        "url": "https://www.pexels.com/license/",
+        "commercial_use": true,
+        "attribution_required": false
+      },
+      "processing": "trimmed to 3.0 s, scaled to 720x1280 (9:16 centre crop), audio removed, H.264 CRF 27 (maxrate 1000k)"
+    }
+  ],
+  "totals": {
+    "images_bytes": 753646,
+    "videos_bytes": 2254931,
+    "library_bytes": 3008577,
+    "library_mb": 2.87
+  },
+  "notes": [
+    "Images are 9:16 (1080x1920) WebP, all under 200 KB.",
+    "Videos are 720x1280 H.264 MP4, 3.0 s, no audio track, 0.35 s crossfade at the loop seam so <video loop> plays without a visible jump.",
+    "Scenes differ from batch 1 (mosque, waves, sunset clouds, dunes, mountains, milky way, rainy street, foggy forest).",
+    "Pexels License: commercial use allowed, modification allowed, attribution not required."
+  ]
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الأذان</title>
+<style>
+  @font-face{font-family:'thmanyah sans';font-style:normal;font-weight:400;font-display:block;
+    src:url('https://ebad.invalid/__f/thmanyahsans-Regular.woff2') format('woff2')}
+  @font-face{font-family:'thmanyah sans';font-style:normal;font-weight:700;font-display:block;
+    src:url('https://ebad.invalid/__f/thmanyahsans-Bold.woff2') format('woff2')}
+  @font-face{font-family:'thmanyah serif display';font-style:normal;font-weight:700;font-display:block;
+    src:url('https://ebad.invalid/__f/thmanyahserifdisplay-Bold.woff2') format('woff2')}
+  @font-face{font-family:'Alexandria';font-style:normal;font-weight:100 900;font-display:block;
+    src:url('https://ebad.invalid/__f/alexandria.woff2') format('woff2'), url('alexandria.woff2') format('woff2')}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    font-family:'thmanyah sans','Noto Naskh Arabic',system-ui,sans-serif;
+    background:radial-gradient(120% 70% at 50% -10%,#1b2d24 0%,#121d18 45%,#0a110d 100%);
+    color:#f2ecdc;display:flex;flex-direction:column;align-items:center;
+    padding:calc(env(safe-area-inset-top,0px) + 34px) 24px calc(env(safe-area-inset-bottom,0px) + 26px);
+    overflow:hidden;user-select:none}
+  .bg{position:fixed;inset:0;background:#0a110d url('adhan-bg.webp') center/cover no-repeat;
+    filter:blur(1.2px) saturate(.95) brightness(.82);transform:scale(1.04);pointer-events:none}
+  .scrim{position:fixed;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,
+      rgba(6,12,9,.92) 0%, rgba(6,12,9,.80) 12%, rgba(6,12,9,.62) 20%,
+      rgba(6,12,9,.55) 27%, rgba(6,12,9,.71) 36%, rgba(6,12,9,.75) 48%,
+      rgba(6,12,9,.76) 58%, rgba(6,12,9,.78) 74%, rgba(6,12,9,.90) 88%,
+      rgba(6,12,9,.96) 100%)}
+  .glow{position:fixed;top:-14%;left:50%;transform:translateX(-50%);width:150%;height:52%;
+    background:radial-gradient(50% 50% at 50% 50%,rgba(216,180,95,.10),transparent 70%);pointer-events:none}
+  .kicker{margin-top:clamp(14px,2.4vh,26px);display:flex;align-items:center;gap:10px;color:#9db3a6;font-size:13px}
+  .kicker i{display:block;width:24px;height:1px;background:linear-gradient(90deg,transparent,#b9a77d)}
+  .kicker i:last-child{background:linear-gradient(270deg,transparent,#b9a77d)}
+  .prayer{margin-top:clamp(4px,1.2vh,12px);font-family:'thmanyah serif display','thmanyah sans',serif;font-size:clamp(44px,7.4vh,66px);line-height:1.3;font-weight:700;color:#f6efdc;
+    text-shadow:0 4px 24px rgba(0,0,0,.45)}
+  .card{margin-top:clamp(18px,3.4vh,36px);width:100%;max-width:340px;background:rgba(255,255,255,.055);
+    border:1px solid rgba(216,180,95,.22);border-radius:20px;padding:16px 18px;
+    display:flex;flex-direction:column;gap:12px}
+  .row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .row .k{font-size:12.5px;color:#9db3a6}
+  .row .v{font-size:16px;font-weight:700;color:#f2ecdc}
+  .row .v.time{font-variant-numeric:tabular-nums;color:#e7c877}
+  .rule{height:1px;background:linear-gradient(90deg,transparent,rgba(205,187,146,.35),transparent)}
+  .top{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;padding-top:16vh}
+  .verse{margin-top:clamp(10px,2.2vh,22px);display:flex;align-items:center;justify-content:center;
+    gap:9px;font-family:'Alexandria',serif;font-size:clamp(18px,4.6vw,21px);font-weight:600;line-height:1.9;
+    color:#e2c47e;letter-spacing:0;max-width:100%}
+  .verse .orn{flex:0 0 auto;width:auto;height:1.5em;color:#e2c47e;opacity:.95}
+  .verse .orn:last-child{transform:scaleX(-1)}
+  .stop{width:100%;max-width:340px;border:0;border-radius:18px;padding:19px 20px;
+    background:linear-gradient(180deg,#e7c877,#c9a24a);color:#1b2413;font-family:inherit;
+    font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;
+    box-shadow:0 10px 30px rgba(201,162,74,.28)}
+  .stop:active{transform:scale(.985)}
+  .stop svg{width:22px;height:22px;color:#1b2413;flex:0 0 auto}
+  body>*:not(.bg):not(.scrim):not(.glow){position:relative;z-index:2}
+  .note{margin-top:14px;font-size:11.5px;color:#7f9189;text-align:center;line-height:1.8;max-width:300px}
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="scrim"></div>
+  <div class="glow"></div>
+  <div class="top">
+  <div class="kicker"><i></i><span>حان الآن وقت صلاة</span><i></i></div>
+  <div class="prayer" id="prayer">الصلاة</div>
+  <div class="card">
+    <div class="row"><span class="k">الأذان</span><span class="v" id="voice">—</span></div>
+    <div class="rule"></div>
+    <div class="row"><span class="k">الوقت</span><span class="v time" id="time">—</span></div>
+  </div>
+  <div class="verse"><svg class="orn" viewBox="0 0 34 56" aria-hidden="true"><path d="M9 10c13 1 16 10 16 18s-3 17-16 18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><path d="M9 10c6 0 9 4 9 9" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><path d="M9 46c6 0 9-4 9-9" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="21" cy="28" r="1.9" fill="currentColor"/></svg><span>وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ</span><svg class="orn" viewBox="0 0 34 56" aria-hidden="true"><path d="M9 10c13 1 16 10 16 18s-3 17-16 18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><path d="M9 10c6 0 9 4 9 9" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><path d="M9 46c6 0 9-4 9-9" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="21" cy="28" r="1.9" fill="currentColor"/></svg></div>
+  </div>
+  <button class="stop" id="stop">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.6" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="8.6" y="8.6" width="6.8" height="6.8" rx="1.5" fill="currentColor"/></svg>
+    <span>إيقاف الأذان</span>
+  </button>
+  <div class="note">الأذان بيكمّل لآخره ويقف لوحده، والشاشة بتقفل معاه.</div>
+<script>
+(function () {
+  function q(n) {
+    var m = new RegExp('[?&]' + n + '=([^&]*)').exec(location.search || '');
+    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
+  }
+  var p = q('p'), v = q('v'), t = q('t');
+  if (p) document.getElementById('prayer').textContent = p;
+  if (v) document.getElementById('voice').textContent = v;
+  if (t) document.getElementById('time').textContent = t;
+  document.getElementById('stop').onclick = function () {
+    try { if (window.AndroidAdhanScreen && window.AndroidAdhanScreen.stop) window.AndroidAdhanScreen.stop(); } catch (e) {}
+  };
+})();
+/*
+  احتياطي للخط: في التطبيق الخطوط بتتفك في الرام وبتتخدم من جوه الـWebView.
+  لو الطلب ماعْدّاش لأي سبب، بناخد البايتات base64 من الجسر ونضيفها كـFontFace.
+  لو مفيش جسر (معاينة في المتصفح) النسخة دي بتتقفل وخلاص.
+*/
+(function () {
+  var b = window.AndroidAdhanScreen;
+  if (!b || !b.font) return;
+  var faces = [
+    ['thmanyah sans', '400', 'thmanyahsans-Regular.woff2'],
+    ['thmanyah sans', '700', 'thmanyahsans-Bold.woff2'],
+    ['thmanyah serif display', '700', 'thmanyahserifdisplay-Bold.woff2']
+  ];
+  function add(f) {
+    try {
+      if (document.fonts.check(f[1] + ' 20px "' + f[0] + '"')) return;
+      var b64 = b.font(f[2]);
+      if (!b64) return;
+      var s = atob(b64), u = new Uint8Array(s.length);
+      for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+      document.fonts.add(new FontFace(f[0], u.buffer, { weight: f[1] }));
+    } catch (e) {}
+  }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () { for (var i = 0; i < faces.length; i++) add(faces[i]); });
+  } else {
+    for (var i = 0; i < faces.length; i++) add(faces[i]);
+  }
+})();
+</script>
+</body>
+</html>

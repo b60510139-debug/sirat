@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp" android:layout_height="wrap_content"
+    android:layout_weight="1" android:layoutDirection="rtl" android:orientation="vertical"
+    android:gravity="center" android:paddingTop="6dp" android:paddingBottom="6dp"
+    android:background="@drawable/widget_pill">
+  <TextView android:fontFamily="@font/thmanyah_sans" android:id="@+id/c_name" android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:text="—" android:textColor="@color/w_muted" android:textSize="9sp" android:maxLines="1"/>
+  <TextView android:fontFamily="@font/thmanyah_sans" android:id="@+id/c_time" android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:text="—" android:textColor="@color/w_ink" android:textSize="11sp" android:textStyle="bold" android:maxLines="1"/>
+</LinearLayout>

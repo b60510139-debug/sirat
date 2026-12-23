@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">صراط</string>
+  <string name="widget_desc">الصلاة القادمة ومواقيت اليوم</string>
+  <string name="widget_next">الصلاة القادمة</string>
+</resources>
